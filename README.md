@@ -27,5 +27,5 @@ C# ve Windows Forms ile geliştirilmiş, yalnızca kendi uygulama penceresi odak
 - Yalnızca uygulama formu aktifken olay yakalar; arka planda çalışma, global hook veya ağ aktarımı yapmaz.
 
 ## Öğrenci Bilgileri
-- **Ad Soyad:** [Adın Soyadın]
-- **Öğrenci Numarası:** [Öğrenci Numaran]
+- **Ad Soyad:** Pelinay Koşan
+- **Öğrenci Numarası:** 250542002
